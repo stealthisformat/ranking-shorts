@@ -12,7 +12,7 @@ Everything syncs to your voice-over automatically.
 You give it a topic, a voice-over and some images. It gives you `short.mp4` and `cover.jpg`. It runs on your own computer, with no API keys and no subscription.
 
 ## ⬇️ Download
-**[ranking-shorts-skill.zip](https://github.com/124zayana-jpg/ranking-shorts/raw/main/ranking-shorts-skill.zip)** (don't unzip it)
+**[ranking-shorts-skill.zip](https://github.com/stealthisformat/ranking-shorts/raw/main/ranking-shorts-skill.zip)** (don't unzip it)
 
 ## Install (one time, about 2 minutes)
 1. Install **Python 3.12** from [python.org](https://www.python.org/downloads/). On Windows, tick **"Add Python to PATH"**.
